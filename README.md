@@ -3,8 +3,6 @@
 A simple and elegant todo list application built with React and Vite. This app allows users to add tasks, mark them as complete or incomplete, and view their progress with visual indicators.
 
 
-4. **Open your browser** and navigate to `http://localhost:5173`
-
 ## 📁 Project Structure
 
 ```
